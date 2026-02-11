@@ -1,0 +1,23 @@
+# Byte-code and compiled files
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+env/
+
+# System files (macOS, Windows, Linux)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Dependencies
+pip-wheels/
+
+# Logs and databases
+*.log
+*.sqlite
+db.sqlite3
+
+# Environment variables and other secrets
+.env
